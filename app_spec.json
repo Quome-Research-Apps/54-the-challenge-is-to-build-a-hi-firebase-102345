@@ -1,0 +1,1 @@
+{"name": "54-the-challenge-is-to-build-a-hi-firebase-102345", "spec": {"port": 8000, "containers": [{"image": "", "name": "54-the-challenge-is-to-build-a-hi-firebase-102345", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
